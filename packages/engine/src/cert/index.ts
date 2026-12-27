@@ -1,4 +1,4 @@
-import * as forge from "node-forge";
+import forge from "node-forge";
 import * as fs from "node:fs";
 
 export interface CertificateData {
